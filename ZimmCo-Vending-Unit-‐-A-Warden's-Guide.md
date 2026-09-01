@@ -1,5 +1,3 @@
-# ZimmCo Vending Unit — A Warden's Guide
-
 A free, interactive 3D prop for **ZimmCo Refreshment Beverages**, a module for the [Mothership RPG](https://www.tuesdayknightgames.com). 
 
 **For all machine information, get the module for FREE:** [ZimmCo Refreshment Beverages on itch.io](https://shanevincent.itch.io/zimmco-refreshment-beverages)
